@@ -82,7 +82,7 @@
 # avg = (float1 + float2) / 2
 # print('The avg of two numbers is :', avg)
 
-# to input 2 numbers from user and print if a is greater or equal to b if not print false
-a = int(input("Enter First Number: "))
-b = int(input("Enter Second Number: "))
-print(a >= b)
+# # to input 2 numbers from user and print if a is greater or equal to b if not print false
+# a = int(input("Enter First Number: "))
+# b = int(input("Enter Second Number: "))
+# print(a >= b)
