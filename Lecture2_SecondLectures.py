@@ -15,6 +15,8 @@
 # str1 = "Health"
 # print(len(str1))
 
+### STRINGS ARE IMMUTABLE - meaning we cannot change the values of a string after it has been created.
+
 # #INDEXING & SLICING
 # str1 = "Chaitanya"
 # print(str1[2])
